@@ -1,261 +1,309 @@
-```html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Unarine Phasha, a software development student building web applications, APIs, databases, and data tools with C#, .NET, Java, Python, JavaScript, React, Node.js, and SQL.">
+    <meta name="description" content="Portfolio of Unarine Phasha, Software Development student.">
     <title>Unarine Phasha | Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <script>
-        try {
-            var t = localStorage.getItem("theme");
-            if (t === "dark" || (!t && matchMedia("(prefers-color-scheme: dark)").matches)) {
-                document.documentElement.classList.add("dark");
-            }
-        } catch (e) {}
-    </script>
 </head>
-
 <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <div class="progress" aria-hidden="true"></div>
 
-    <header>
-        <a href="#top" class="logo">una<span>.</span></a>
+<header class="site-header">
+    <div class="container nav-wrap">
 
-        <nav aria-label="Main">
+        <nav>
+            <a href="#home">Home</a>
             <a href="#about">About</a>
-            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
             <a href="#projects">Projects</a>
-            <a href="#cv">CV</a>
+            <a href="#skills">Skills</a>
+            <a href="#cv">My CV</a>
+            <a href="#contact">Contact</a>
         </nav>
+    </div>
+</header>
 
-        <button id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
-    </header>
+<main>
 
-    <main id="main">
-        <section class="hero" id="top">
-            <div class="hero-content">
-                <p class="status"><span aria-hidden="true"></span>Final-year software development student</p>
+    <!-- HOME -->
+    <section class="section hero" id="home">
+        <div class="container">
+            <p class="eyebrow">Software Development Student</p>
 
-                <h1>
-                    Hi, I'm
-                    <span class="scribble">Unarine<svg viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8 Q 14 0 26 8 T 50 8 T 74 8 T 98 8 T 122 8 T 146 8 T 170 8 T 198 8"/></svg></span>.
-                </h1>
+            <h1>Hi, I'm <span>Unarine Phasha.</span></h1>
 
-                <p class="intro-text">
-                    I'm a software development student who enjoys building useful applications across the stack—from web interfaces and full-stack platforms to APIs, databases, and data-focused tools. I work with C#, .NET, Java, Python, JavaScript, React, Node.js, SQL, and more. I’m keen to contribute, collaborate, and keep growing as a developer.
+            <p class="hero-intro">
+               I am a Software Development student at Belgium Campus IT Varsity,
+    passionate about learning, building applications and developing
+    practical solutions through technology.
+            </p>
+
+            <div class="button-row">
+                <a href="#projects" class="button button-primary">View My Projects</a>
+                <a href="#contact" class="button button-outline">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+        <div class="container narrow">
+            <p class="eyebrow">About Me</p>
+
+            <img src="assets/unarine-photo.jpeg" alt="Photo of Unarine" class="profile-picture">
+
+            <h2>A Little About <span>Me</span></h2>
+
+            <p>
+                I'm a Software Development student at Belgium Campus with
+                project experience across full-stack web development,
+                application development, databases and data tools.
+                I have worked on projects including an employment platform,
+                a student planning dashboard and a Python desktop currency
+                application connected to an exchange-rate API.
+                I'm curious, approachable and comfortable learning new tools,
+                explaining ideas and working with others. In 2026, I led the
+                Sign Language Club and taught fellow students South African
+                Sign Language (SASL).
+                I'm currently seeking an internship, graduate programme
+                or suitable entry-level opportunity where I can contribute
+                and continue developing my skills.
+            </p>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section section-dark" id="education">
+        <div class="container">
+            <p class="eyebrow">Education</p>
+            <h2>My <span>Education</span></h2>
+
+            <div class="simple-list">
+                <article class="list-item">
+                    <div>
+                        <h3>National Diploma in Information Technology</h3>
+                        <p>Belgium Campus</p>
+                    </div>
+                    <span class="status">In Progress</span>
+                </article>
+
+                <article class="list-item">
+                    <div>
+                        <h3>Higher Certificate in Digital Entrepreneurship</h3>
+                        <p>University of Johannesburg, through the FNB App Academy</p>
+                    </div>
+                    <span class="status">In Progress</span>
+                </article>
+
+                <article class="list-item">
+                    <div>
+                        <h3>Matriculation</h3>
+                        <p>Hoërskool Pretoria Wes</p>
+                    </div>
+                    <span class="status">2022</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    
+<!-- PROJECTS -->
+<section class="section" id="projects">
+    <div class="container">
+        <p class="eyebrow">Selected Work</p>
+        <h2>Projects I've <span>Worked On</span></h2>
+
+        <article class="project">
+            <h3>KAZI Employment Platform</h3>
+            <p class="tech">React | JavaScript | Node.js | Express | PostgreSQL</p>
+            <p>
+                A full-stack employment platform designed to connect
+                South African job seekers with employment opportunities.
+                Users can register, log in, create and manage profiles,
+                and explore available job opportunities.
+            </p>
+            <a class="text-link" href="https://github.com/Unarine-Phasha/KAZI"
+               target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        </article>
+
+        <article class="project">
+            <h3>SpendSmart</h3>
+            <p class="tech">Python | FastAPI | PostgreSQL | SQLAlchemy | JavaScript | Chart.js</p>
+            <p>
+                A personal finance management application designed to
+                help users track income and expenses, manage monthly
+                budgets and understand spending habits. It includes
+                dashboard summaries and interactive charts.
+            </p>
+            <a class="text-link" href="https://github.com/Unarine-Phasha/SpendSmart"
+               target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        </article>
+
+        <article class="project">
+            <h3>Currency Dashboard</h3>
+            <p class="tech">Python | Flet | Requests | Frankfurter API</p>
+            <p>
+                A desktop currency application for retrieving and comparing
+                published exchange rates between ZAR, USD, EUR, GBP, AUD,
+                JPY and CAD. It includes currency selection, a refresh
+                function, rate update dates and connection error handling.
+            </p>
+            <a class="text-link" href="https://github.com/Unarine-Phasha/unarine_exchange_dashboard"
+               target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        </article>
+
+        <article class="project">
+            <h3>Student Life Dashboard</h3>
+            <p class="tech">HTML | CSS | JavaScript</p>
+            <p>
+                An academic management dashboard that helps students
+                organise assignments, track deadlines, monitor task
+                completion and calculate the marks needed to achieve
+                their target grades.
+            </p>
+            <a class="text-link" href="https://github.com/Unarine-Phasha/StudentLifeDashboard"
+               target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        </article>
+
+        <article class="project">
+            <h3>Personal Portfolio Website</h3>
+            <p class="tech">HTML | CSS</p>
+            <p>
+                A responsive website created to showcase my technical
+                skills, educational background, projects and professional
+                information.
+            </p>
+            <a class="text-link" href="https://github.com/Unarine-Phasha/MyPortfolio"
+               target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        </article>
+
+        <article class="project">
+            <h3>Student Records Management System</h3>
+            <p class="tech">C#</p>
+            <p>
+                A student records management application developed
+                using C#. It provides functionality for registering
+                students, displaying records, searching by student ID
+                and managing student information.
+            </p>
+            <a class="text-link" href="https://github.com/Unarine-Phasha/ExamPractice"
+               target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        </article>
+    </div>
+</section>
+
+
+    <!-- SKILLS -->
+    <section class="section section-dark" id="skills">
+        <div class="container">
+            <p class="eyebrow">Technical Skills</p>
+            <h2>Tools and <span>Technologies</span></h2>
+
+            <div class="skill-group">
+                <h3>Programming</h3>
+                <p>C# | Java | Python | JavaScript</p>
+            </div>
+
+            <div class="skill-group">
+                <h3>Web and Application Development</h3>
+                <p>HTML | CSS | React | .NET | ASP.NET | Entity Framework | Node.js | Express | Flet</p>
+            </div>
+
+            <div class="skill-group">
+                <h3>Databases and Data</h3>
+                <p>SQL | SQL Server | MySQL | PostgreSQL | SQLite | NoSQL | Microsoft Access | Power BI | Database Design | Queries and Joins | Stored Procedures | Views | Indexes | Data Analysis</p>
+            </div>
+
+            <div class="skill-group">
+                <h3>Tools and Practices</h3>
+                <p>Git | GitHub | Docker | Visual Studio | VS Code | IntelliJ IDEA | NetBeans | Microsoft Office | Object-Oriented Programming | Data Structures and Algorithms | Unit Testing | Agile | Problem-Solving</p>
+            </div>
+
+            <div class="skill-group">
+                <h3>Leadership and Languages</h3>
+                <p>Sign Language Club Leadership | Teaching | Communication</p>
+                <p>English (Native) | Venda (Native) | South African Sign Language (Native) | Sepedi (Advanced) | Afrikaans (Basic)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV DOWNLOAD -->
+    <section class="section cv-section" id="cv">
+        <div class="container cv-content">
+            <div>
+                <p class="eyebrow">For Recruiters</p>
+                <h2>Interested in My <span>Profile?</span></h2>
+                <p>
+                    Download my CV for a summary of my education,
+                    technical skills, projects and experience.
+                </p>
+            </div>
+
+            <a href="assets/Unarine_Phasha_CV.pdf"
+               class="button button-primary" download>
+                Download My CV ↓
+            </a>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-dark" id="contact">
+        <div class="container">
+            <p class="eyebrow">Get In Touch</p>
+            <h2>Contact <span>Me</span></h2>
+
+            <p class="contact-intro">
+                I'm open to internship, graduate programme and entry-level
+                opportunities. Feel free to get in touch.
+            </p>
+
+            <div class="contact-list">
+                <p>
+                    <span>Email</span>
+                    <a href="mailto:phashaunarine@gmail.com">phashaunarine@gmail.com</a>
                 </p>
 
-                <div class="actions">
-                    <a class="button" href="#projects">View my projects</a>
-                    <a class="text-link" href="assets/unarine-cv.pdf" target="_blank" rel="noopener">View my CV</a>
-                </div>
+                <p>
+                    <span>Phone</span>
+                    <a href="tel:+27817499494">081 749 9494</a>
+                </p>
+
+                <p>
+                    <span>Location</span>
+                    <strong>Pretoria, South Africa</strong>
+                </p>
+
+                <p>
+                    <span>LinkedIn</span>
+                    <a href="https://www.linkedin.com/in/unarine-phasha/"
+                       target="_blank" rel="noopener noreferrer">
+                       linkedin.com/in/unarine-phasha
+                    </a>
+                </p>
+
+                <p>
+                    <span>GitHub</span>
+                    <a href="https://github.com/Unarine-Phasha"
+                       target="_blank" rel="noopener noreferrer">
+                       github.com/Unarine-Phasha
+                    </a>
+                </p>
             </div>
+        </div>
+    </section>
 
-            <div class="photo-wrap">
-                <img src="assets/unarine-photo.jpeg" alt="Photo of Unarine Phasha">
+</main>
 
-                <button class="heart-badge" id="heart" type="button" aria-label="Send a heart">
-                    <span aria-hidden="true">♥</span><b id="heart-count"></b>
-                </button>
+<footer>
+    <div class="container footer-content">
+        <a href="mailto:phashaunarine@gmail.com">
+            phashaunarine@gmail.com
+        </a>
+        <a href="#home">Back to Top ↑</a>
+    </div>
+</footer>
 
-                <div class="code-card">
-<pre><code><span class="c">-- about_me.sql</span>
-<span class="k">SELECT</span> name, role, skills
-<span class="k">FROM</span> unarine;</code></pre>
-                    <pre class="query-output" id="query-output" hidden><code>name   | Unarine Phasha
-role   | Software dev student
-skills | C#, .NET, Java, SQL</code></pre>
-                    <button type="button" id="run-query" aria-expanded="false" aria-controls="query-output">▶ Run query</button>
-                </div>
-            </div>
-        </section>
-
-        <section id="about">
-            <div class="about-grid">
-                <h2>About me</h2>
-
-                <div class="about-text">
-                    <p>
-                        I'm a curious, upbeat software development student who enjoys
-                        turning ideas into useful applications. I like working across
-                        different parts of a project, from building web interfaces with
-                        HTML, CSS, JavaScript, and React to developing applications and
-                        APIs with C#, .NET, Java, Node.js, and Express. I've also designed
-                        and queried SQL databases, built Python tools, and used Power BI
-                        to work with data.
-                    </p>
-                    <p>
-                        I'm a welcoming, people-oriented person who enjoys communicating,
-                        collaborating, and learning alongside others. In 2026, I led the
-                        South African Sign Language club and taught other students to
-                        sign. I learned SASL in about three months, which reflects my
-                        curiosity and willingness to take on something new. I try to
-                        bring that same attitude to programming: stay patient, learn from
-                        mistakes, and keep improving.
-                    </p>
-                    <p>Outside of coding, I enjoy:</p>
-                    <ul class="chips">
-                        <li>Reading</li>
-                        <li>Gaming</li>
-                        <li>Playing guitar</li>
-                        <li>Creative projects</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills">
-            <h2>Skills</h2>
-            <p class="section-intro">Tools and technologies I've worked with.</p>
-
-            <div class="filters" role="group" aria-label="Filter skills">
-                <button type="button" data-filter="all" aria-pressed="true">All</button>
-                <button type="button" data-filter="languages" aria-pressed="false">Languages</button>
-                <button type="button" data-filter="tools" aria-pressed="false">Frameworks and tools</button>
-                <button type="button" data-filter="sql" aria-pressed="false">Databases and SQL</button>
-                <button type="button" data-filter="practices" aria-pressed="false">Practices</button>
-                <button type="button" data-filter="beyond" aria-pressed="false">Beyond code</button>
-            </div>
-
-            <div class="skills-groups">
-                <div class="skills-group" data-group="languages">
-                    <h3>Languages</h3>
-                    <ul class="chips">
-                        <li>C#</li>
-                        <li>Java</li>
-                        <li>Python</li>
-                        <li>JavaScript</li>
-                        <li>HTML</li>
-                        <li>CSS</li>
-                    </ul>
-                </div>
-
-                <div class="skills-group" data-group="tools">
-                    <h3>Frameworks and tools</h3>
-                    <ul class="chips">
-                        <li>.NET</li>
-                        <li>ASP.NET</li>
-                        <li>Entity Framework</li>
-                        <li>React</li>
-                        <li>Node.js</li>
-                        <li>Express</li>
-                        <li>Docker</li>
-                        <li>Git</li>
-                        <li>GitHub</li>
-                        <li>Visual Studio</li>
-                        <li>VS Code</li>
-                        <li>IntelliJ</li>
-                        <li>Power BI</li>
-                    </ul>
-                </div>
-
-                <div class="skills-group featured" data-group="sql">
-                    <h3>Databases and SQL</h3>
-                    <ul class="chips">
-                        <li>SQL</li>
-                        <li>SQL Server</li>
-                        <li>MySQL</li>
-                        <li>PostgreSQL</li>
-                        <li>SQLite</li>
-                        <li>NoSQL</li>
-                        <li>Database design</li>
-                        <li>Queries and joins</li>
-                        <li>Stored procedures</li>
-                        <li>Views and indexes</li>
-                        <li>Data analysis</li>
-                    </ul>
-                </div>
-
-                <div class="skills-group" data-group="practices">
-                    <h3>Practices</h3>
-                    <ul class="chips">
-                        <li>Object-oriented programming</li>
-                        <li>Unit testing</li>
-                        <li>Agile</li>
-                        <li>Data structures and algorithms</li>
-                    </ul>
-                </div>
-
-                <div class="skills-group" data-group="beyond">
-                    <h3>Beyond code</h3>
-                    <ul class="chips">
-                        <li>South African Sign Language</li>
-                        <li>Leadership</li>
-                        <li>Teaching</li>
-                        <li>Communication</li>
-                        <li>Quick learner</li>
-                        <li>Computer architecture</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects">
-            <h2>My projects</h2>
-            <p class="section-intro">Projects across full-stack development, data, and practical web and desktop applications.</p>
-
-            <div class="projects-list">
-                <article class="project">
-                    <div>
-                        <h3>SpendSmart</h3>
-                        <p>A responsive personal finance tracker for managing income, expenses, monthly category budgets, and spending insights, with private accounts and dashboard summaries.</p>
-                        <p class="technologies">Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, JavaScript, Chart.js</p>
-                    </div>
-                    <a class="pill" href="https://github.com/Unarine-Phasha/SpendSmart" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
-                </article>
-
-<article class="project">
-                    <div>
-                        <h3>KAZI Employment Platform</h3>
-                        <p>A full-stack platform that connects South African job seekers with employment opportunities, with registration and login, user profiles and a job search interface.</p>
-                        <p class="technologies">React, JavaScript, Node.js, Express, PostgreSQL</p>
-                    </div>
-                    <a class="pill" href="https://github.com/Unarine-Phasha/KAZI" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
-                </article>
-
-                <article class="project">
-                    <div>
-                        <h3>Personal Portfolio</h3>
-                        <p>A website where I share my work, skills and progress as a developer.</p>
-                        <p class="technologies">HTML, CSS, JavaScript</p>
-                    </div>
-                    <a class="pill" href="https://github.com/Unarine-Phasha" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
-                </article>
-
-                <article class="project">
-                    <div>
-                        <h3>Student Life Dashboard</h3>
-                        <p>A dashboard for tracking assignments and calculating the marks needed to reach a target grade.</p>
-                        <p class="technologies">Assignment tracker, grade calculator</p>
-                    </div>
-                    <a class="pill" href="https://unarine-phasha.github.io/StudentLifeDashboard/" target="_blank" rel="noopener noreferrer">Open live project <span aria-hidden="true">↗</span></a>
-                </article>
-
-                <article class="project">
-                    <div>
-                        <h3>Currency Dashboard</h3>
-                        <p>A desktop app for checking exchange rates between ZAR, USD, EUR, GBP, AUD, JPY and CAD. It pulls the latest published rates from the Frankfurter API, shows the date of the rates, and handles connection errors. Built for my FNB App Academy capstone.</p>
-                        <p class="technologies">Python, Flet, Requests, Frankfurter API</p>
-                    </div>
-                    <a class="pill" href="https://github.com/Unarine-Phasha/unarine_exchange_dashboard" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
-                </article>
-            </div>
-        </section>
-
-        <section id="cv">
-            <div class="cv-box">
-                <h2>My CV</h2>
-                <p>View or download my CV for details on my background, studies and skills.</p>
-                <a class="button light" href="assets/unarine-cv.pdf" download>Download CV ↓</a>
-            </div>
-        </section>
-    </main>
-    <script src="script.js"></script>
 </body>
 </html>
